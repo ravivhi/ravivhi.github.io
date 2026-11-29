@@ -62,17 +62,5 @@
         "DE:D0:70:08:8A:BA:34:18:D6:E7:CF:B7:83:C2:ED:C9:B5:D0:8D:81:F8:C1:12:92:DC:DA:F4:D0:69:EA:BC:52"
       ]
     }
-  },
-  {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.raviv.babyVocabulary",
-      "sha256_cert_fingerprints": [
-        "DA:FA:93:DF:58:48:52:ED:CB:5D:8C:2A:55:DF:0C:55:FB:21:2D:57:DD:DB:F3:10:FB:80:2B:35:00:DA:D5:9F"
-      ]
-    }
   }
 ]
